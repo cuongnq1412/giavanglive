@@ -1,0 +1,17 @@
+node_modules/
+.vite/
+dist/
+dist-react/
+
+*.log
+*.zip
+
+.vscode/
+.env
+.env.*
+
+data/*.json
+!data/.gitkeep
+
+uploads/*
+!uploads/.gitkeep
